@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/plugin.json",
+  "name": "JSON Demo Plugin",
+  "uri": "https://example.com/json-demo-plugin",
+  "description": "A demo plugin using JSON metadata in plugin.json instead of PHP file headers.",
+  "author": "Ben Word",
+  "authorUri": "https://roots.io",
+  "version": "1.0.0",
+  "textDomain": "json-demo-plugin",
+  "mainFile": "bootstrap.php",
+  "requires": {
+    "wordpress": "7.0",
+    "php": "8.0"
+  }
+}
